@@ -1,0 +1,10 @@
+[package]
+name = "cedra-dex"
+version = "0.0.1"
+
+[dependencies]
+MoveStdlib = { git = "https://github.com/cedra-labs/cedra-framework.git", subdir = "move-stdlib", rev = "main" }
+
+[addresses]
+dex = "0x7a688ac3835f1d7045967e1983cc40327c566da9458471c3397fea3fb787d747"
+CedraStdlib = "0x1"
